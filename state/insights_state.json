@@ -10,12 +10,22 @@
       "ig_id": "18186001273439618",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Piloto Martim Ventura segundo em Rally2 na penúlti",
+      "source": "rtp.pt/desporto",
+      "ts": 1795911425.0678895,
+      "fb_id": "1663420812129751",
+      "fb_media_id": "1663420812129751",
+      "ig_id": "18037577252906573",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "posts": 1
   },
   "dow_hours": {},
