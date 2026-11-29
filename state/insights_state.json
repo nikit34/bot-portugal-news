@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Liga Europa. Viktoria Plzen - SL Benfica O Benfica",
-      "source": "rtp.pt/desporto",
-      "ts": 1795881668.9738855,
-      "fb_id": "1140987455483051",
-      "fb_media_id": "1140987455483051",
-      "ig_id": "18186001273439618",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Piloto Martim Ventura segundo em Rally2 na penúlti",
       "source": "rtp.pt/desporto",
       "ts": 1795911425.0678895,
@@ -29,18 +19,55 @@
       "fb_media_id": "1622186965896206",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "T7, Ep. 10 | Jota Silva no Sporting O Sporting ata",
+      "source": "zerozero.pt",
+      "ts": 1795968251.337144,
+      "fb_id": "1615731456509192",
+      "fb_media_id": "1615731456509192",
+      "ig_id": "18376464040208931",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
-  "sources": {},
-  "hours": {},
+  "sources": {
+    "rtp.pt/desporto": {
+      "reach_avg": 1.6392,
+      "n": 1
+    }
+  },
+  "hours": {
+    "16": {
+      "reach_avg": 1.6392,
+      "n": 1
+    }
+  },
   "ig_quota": {
     "day": "2026-11-29",
-    "posts": 1
+    "posts": 2
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "dow_hours": {
+    "5-16": {
+      "reach_avg": 1.6392,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 1.6392,
+      "n": 1
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 1.6392,
+      "n": 1
+    }
+  },
+  "reward_samples": [
+    1.6392
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1795881708.9830134
+  "last_scored_ts": 1795968291.362804
 }
