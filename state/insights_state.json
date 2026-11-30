@@ -2,82 +2,26 @@
   "version": 1,
   "pending": [
     {
-      "head": "Piloto Martim Ventura segundo em Rally2 na penúlti",
-      "source": "rtp.pt/desporto",
-      "ts": 1795911425.0678895,
-      "fb_id": "1663420812129751",
-      "fb_media_id": "1663420812129751",
-      "ig_id": "18037577252906573",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "Resumo do dia — 29.11.2026",
-      "source": "digest",
-      "ts": 1795911768.3966053,
-      "fb_id": "1622186965896206",
-      "fb_media_id": "1622186965896206",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
-      "head": "T7, Ep. 10 | Jota Silva no Sporting O Sporting ata",
+      "head": "O FC Felgueiras x FC Porto foi assim... O árbitro",
       "source": "zerozero.pt",
-      "ts": 1795968251.337144,
-      "fb_id": "1615731456509192",
-      "fb_media_id": "1615731456509192",
-      "ig_id": "18376464040208931",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "Morreu Juary, autor do golo que fez do FC Porto ca",
-      "source": "rtp.pt/desporto",
-      "ts": 1796001149.53564,
-      "fb_id": "1826936858529260",
-      "fb_media_id": "1826936858529260",
-      "ig_id": "17916421725489928",
+      "ts": 1796068918.754142,
+      "fb_id": "1325852596334338",
+      "fb_media_id": "1325852596334338",
+      "ig_id": "18151000744577923",
       "is_video": true,
       "hashtag_n": 3
     }
   ],
-  "sources": {
-    "rtp.pt/desporto": {
-      "reach_avg": 1.6392,
-      "n": 1
-    }
-  },
-  "hours": {
-    "16": {
-      "reach_avg": 1.6392,
-      "n": 1
-    }
-  },
+  "sources": {},
+  "hours": {},
   "ig_quota": {
     "day": "2026-11-30",
     "posts": 1
   },
-  "dow_hours": {
-    "5-16": {
-      "reach_avg": 1.6392,
-      "n": 1
-    }
-  },
-  "formats": {
-    "video": {
-      "reach_avg": 1.6392,
-      "n": 1
-    }
-  },
-  "variants": {
-    "tags:3+": {
-      "reach_avg": 1.6392,
-      "n": 1
-    }
-  },
-  "reward_samples": [
-    1.6392
-  ],
+  "dow_hours": {},
+  "formats": {},
+  "variants": {},
+  "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1795968291.362804
+  "last_scored_ts": 1796068958.795055
 }
