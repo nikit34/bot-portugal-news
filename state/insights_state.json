@@ -29,6 +29,16 @@
       "ig_id": "18376464040208931",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Morreu Juary, autor do golo que fez do FC Porto ca",
+      "source": "rtp.pt/desporto",
+      "ts": 1796001149.53564,
+      "fb_id": "1826936858529260",
+      "fb_media_id": "1826936858529260",
+      "ig_id": "17916421725489928",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -44,8 +54,8 @@
     }
   },
   "ig_quota": {
-    "day": "2026-11-29",
-    "posts": 2
+    "day": "2026-11-30",
+    "posts": 1
   },
   "dow_hours": {
     "5-16": {
