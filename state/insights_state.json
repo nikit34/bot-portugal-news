@@ -10,13 +10,22 @@
       "ig_id": "18151000744577923",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Resumo do dia — 01.12.2026",
+      "source": "digest",
+      "ts": 1796115408.0574055,
+      "fb_id": "1675287960919677",
+      "fb_media_id": "1675287960919677",
+      "is_video": true,
+      "is_digest": true
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-11-30",
-    "posts": 1
+    "day": "2026-12-01",
+    "posts": 0
   },
   "dow_hours": {},
   "formats": {},
