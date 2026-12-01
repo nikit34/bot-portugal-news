@@ -19,13 +19,21 @@
       "fb_media_id": "1675287960919677",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Em jogo de muitos portugueses, AS Roma goleia Monz",
+      "source": "zerozero.pt",
+      "ts": 1796118437.0324864,
+      "ig_id": "18204690031384770",
+      "is_video": true,
+      "hashtag_n": 5
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-01",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
