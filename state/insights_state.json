@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "O FC Felgueiras x FC Porto foi assim... O árbitro",
-      "source": "zerozero.pt",
-      "ts": 1796068918.754142,
-      "fb_id": "1325852596334338",
-      "fb_media_id": "1325852596334338",
-      "ig_id": "18151000744577923",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 01.12.2026",
       "source": "digest",
       "ts": 1796115408.0574055,
@@ -21,24 +11,62 @@
       "is_digest": true
     },
     {
-      "head": "Em jogo de muitos portugueses, AS Roma goleia Monz",
-      "source": "zerozero.pt",
-      "ts": 1796118437.0324864,
-      "ig_id": "18204690031384770",
+      "head": "Clássico no Dragão. Gabriel Mec já treina com equi",
+      "source": "rtp.pt/desporto",
+      "ts": 1796211539.493802,
+      "fb_id": "1686742583126050",
+      "fb_media_id": "1686742583126050",
+      "ig_id": "18131987806869413",
       "is_video": true,
-      "hashtag_n": 5
+      "hashtag_n": 3
     }
   ],
-  "sources": {},
-  "hours": {},
+  "sources": {
+    "zerozero.pt": {
+      "reach_avg": 2.9056925527097066,
+      "n": 2
+    }
+  },
+  "hours": {
+    "20": {
+      "reach_avg": 1.9872999999999998,
+      "n": 1
+    },
+    "9": {
+      "reach_avg": 3.6528,
+      "n": 1
+    }
+  },
   "ig_quota": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "posts": 1
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "dow_hours": {
+    "0-20": {
+      "reach_avg": 1.9872999999999998,
+      "n": 1
+    },
+    "1-9": {
+      "reach_avg": 3.6528,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 2.9056925527097066,
+      "n": 2
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 2.9056925527097066,
+      "n": 2
+    }
+  },
+  "reward_samples": [
+    1.9872999999999998,
+    3.6528
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1796068958.795055
+  "last_scored_ts": 1796211579.508029
 }
