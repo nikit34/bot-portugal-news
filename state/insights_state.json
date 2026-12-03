@@ -11,12 +11,12 @@
       "is_digest": true
     },
     {
-      "head": "Clássico no Dragão. Gabriel Mec já treina com equi",
-      "source": "rtp.pt/desporto",
-      "ts": 1796211539.493802,
-      "fb_id": "1686742583126050",
-      "fb_media_id": "1686742583126050",
-      "ig_id": "18131987806869413",
+      "head": "Campeão europeu pelo FC Porto é o novo treinador d",
+      "source": "zerozero.pt",
+      "ts": 1796312536.097145,
+      "fb_id": "1102603836150781",
+      "fb_media_id": "1102603836150781",
+      "ig_id": "18035353841860392",
       "is_video": true,
       "hashtag_n": 3
     }
@@ -25,6 +25,10 @@
     "zerozero.pt": {
       "reach_avg": 2.9056925527097066,
       "n": 2
+    },
+    "rtp.pt/desporto": {
+      "reach_avg": 9.693000000000001,
+      "n": 1
     }
   },
   "hours": {
@@ -35,10 +39,14 @@
     "9": {
       "reach_avg": 3.6528,
       "n": 1
+    },
+    "11": {
+      "reach_avg": 9.693000000000001,
+      "n": 1
     }
   },
   "ig_quota": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "posts": 1
   },
   "dow_hours": {
@@ -49,24 +57,29 @@
     "1-9": {
       "reach_avg": 3.6528,
       "n": 1
+    },
+    "2-11": {
+      "reach_avg": 9.693000000000001,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 2.9056925527097066,
-      "n": 2
+      "reach_avg": 6.978077021083883,
+      "n": 3
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 2.9056925527097066,
-      "n": 2
+      "reach_avg": 6.978077021083883,
+      "n": 3
     }
   },
   "reward_samples": [
     1.9872999999999998,
-    3.6528
+    3.6528,
+    9.693000000000001
   ],
   "recent_winners": [],
-  "last_scored_ts": 1796211579.508029
+  "last_scored_ts": 1796312576.1196241
 }
