@@ -28,6 +28,14 @@
       "fb_media_id": "1009866895019690",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Benfica vai recorrer à via judicial para travar pr",
+      "source": "rtp.pt/desporto",
+      "ts": 1796378071.069654,
+      "ig_id": "18136634269765793",
+      "is_video": true,
+      "hashtag_n": 4
     }
   ],
   "sources": {
@@ -55,7 +63,7 @@
     }
   },
   "ig_quota": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "posts": 1
   },
   "dow_hours": {
