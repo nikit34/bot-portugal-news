@@ -45,6 +45,14 @@
       "fb_media_id": "2240058323604714",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Lamine Yamal sofre lesão muscular e só volta a jog",
+      "source": "rtp.pt/desporto",
+      "ts": 1796487094.3401344,
+      "ig_id": "17879283258697010",
+      "is_video": true,
+      "hashtag_n": 5
     }
   ],
   "sources": {
@@ -77,7 +85,7 @@
   },
   "ig_quota": {
     "day": "2026-12-05",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {
     "0-20": {
