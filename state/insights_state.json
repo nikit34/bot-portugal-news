@@ -2,133 +2,26 @@
   "version": 1,
   "pending": [
     {
-      "head": "Resumo do dia — 01.12.2026",
-      "source": "digest",
-      "ts": 1796115408.0574055,
-      "fb_id": "1675287960919677",
-      "fb_media_id": "1675287960919677",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
-      "head": "Resumo do dia — 03.12.2026",
-      "source": "digest",
-      "ts": 1796328505.2294884,
-      "fb_id": "1009866895019690",
-      "fb_media_id": "1009866895019690",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
-      "head": "Resumo do dia — 05.12.2026",
-      "source": "digest",
-      "ts": 1796434828.5749228,
-      "fb_id": "2240058323604714",
-      "fb_media_id": "2240058323604714",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
-      "head": "Lamine Yamal sofre lesão muscular e só volta a jog",
-      "source": "rtp.pt/desporto",
-      "ts": 1796487094.3401344,
-      "ig_id": "17879283258697010",
-      "is_video": true,
-      "hashtag_n": 5
-    },
-    {
-      "head": "Artur Jorge é eleito o melhor treinador do Brasile",
-      "source": "rtp.pt/desporto",
-      "ts": 1796518214.524656,
-      "fb_id": "1650725520184735",
-      "fb_media_id": "1650725520184735",
-      "ig_id": "18023921627955759",
+      "head": "Centralização: o dinheiro e a visão de curto prazo",
+      "source": "abola.pt",
+      "ts": 1796573609.4002204,
+      "fb_id": "2043763963270111",
+      "fb_media_id": "2043763963270111",
+      "ig_id": "18119777483026032",
       "is_video": true,
       "hashtag_n": 3
     }
   ],
-  "sources": {
-    "zerozero.pt": {
-      "reach_avg": 2.5960047868967946,
-      "n": 3
-    },
-    "rtp.pt/desporto": {
-      "reach_avg": 6.718698000000001,
-      "n": 3
-    }
-  },
-  "hours": {
-    "20": {
-      "reach_avg": 1.9872999999999998,
-      "n": 1
-    },
-    "9": {
-      "reach_avg": 3.4643999999999995,
-      "n": 2
-    },
-    "11": {
-      "reach_avg": 9.693000000000001,
-      "n": 1
-    },
-    "15": {
-      "reach_avg": 1.8734,
-      "n": 1
-    },
-    "21": {
-      "reach_avg": 4.446400000000001,
-      "n": 1
-    }
-  },
+  "sources": {},
+  "hours": {},
   "ig_quota": {
     "day": "2026-12-06",
     "posts": 1
   },
-  "dow_hours": {
-    "0-20": {
-      "reach_avg": 1.9872999999999998,
-      "n": 1
-    },
-    "1-9": {
-      "reach_avg": 3.6528,
-      "n": 1
-    },
-    "2-11": {
-      "reach_avg": 9.693000000000001,
-      "n": 1
-    },
-    "3-15": {
-      "reach_avg": 1.8734,
-      "n": 1
-    },
-    "4-9": {
-      "reach_avg": 3.0248,
-      "n": 1
-    },
-    "4-21": {
-      "reach_avg": 4.446400000000001,
-      "n": 1
-    }
-  },
-  "formats": {
-    "video": {
-      "reach_avg": 4.637998218231771,
-      "n": 6
-    }
-  },
-  "variants": {
-    "tags:3+": {
-      "reach_avg": 4.637998218231771,
-      "n": 6
-    }
-  },
-  "reward_samples": [
-    1.9872999999999998,
-    3.6528,
-    9.693000000000001,
-    1.8734,
-    3.0248,
-    4.446400000000001
-  ],
+  "dow_hours": {},
+  "formats": {},
+  "variants": {},
+  "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1796518254.5539129
+  "last_scored_ts": 1796573649.4402945
 }
