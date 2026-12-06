@@ -20,24 +20,6 @@
       "is_digest": true
     },
     {
-      "head": "Benfica vai recorrer à via judicial para travar pr",
-      "source": "rtp.pt/desporto",
-      "ts": 1796378071.069654,
-      "ig_id": "18136634269765793",
-      "is_video": true,
-      "hashtag_n": 4
-    },
-    {
-      "head": "Vitória pede respeito pela “vontade maioritária” n",
-      "source": "rtp.pt/desporto",
-      "ts": 1796419550.1977565,
-      "fb_id": "1054298061032622",
-      "fb_media_id": "1054298061032622",
-      "ig_id": "18458157538127972",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 05.12.2026",
       "source": "digest",
       "ts": 1796434828.5749228,
@@ -53,6 +35,16 @@
       "ig_id": "17879283258697010",
       "is_video": true,
       "hashtag_n": 5
+    },
+    {
+      "head": "Artur Jorge é eleito o melhor treinador do Brasile",
+      "source": "rtp.pt/desporto",
+      "ts": 1796518214.524656,
+      "fb_id": "1650725520184735",
+      "fb_media_id": "1650725520184735",
+      "ig_id": "18023921627955759",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -61,8 +53,8 @@
       "n": 3
     },
     "rtp.pt/desporto": {
-      "reach_avg": 9.693000000000001,
-      "n": 1
+      "reach_avg": 6.718698000000001,
+      "n": 3
     }
   },
   "hours": {
@@ -71,8 +63,8 @@
       "n": 1
     },
     "9": {
-      "reach_avg": 3.6528,
-      "n": 1
+      "reach_avg": 3.4643999999999995,
+      "n": 2
     },
     "11": {
       "reach_avg": 9.693000000000001,
@@ -81,10 +73,14 @@
     "15": {
       "reach_avg": 1.8734,
       "n": 1
+    },
+    "21": {
+      "reach_avg": 4.446400000000001,
+      "n": 1
     }
   },
   "ig_quota": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "posts": 1
   },
   "dow_hours": {
@@ -103,26 +99,36 @@
     "3-15": {
       "reach_avg": 1.8734,
       "n": 1
+    },
+    "4-9": {
+      "reach_avg": 3.0248,
+      "n": 1
+    },
+    "4-21": {
+      "reach_avg": 4.446400000000001,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 5.446673914758717,
-      "n": 4
+      "reach_avg": 4.637998218231771,
+      "n": 6
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 5.446673914758717,
-      "n": 4
+      "reach_avg": 4.637998218231771,
+      "n": 6
     }
   },
   "reward_samples": [
     1.9872999999999998,
     3.6528,
     9.693000000000001,
-    1.8734
+    1.8734,
+    3.0248,
+    4.446400000000001
   ],
   "recent_winners": [],
-  "last_scored_ts": 1796419590.214244
+  "last_scored_ts": 1796518254.5539129
 }
