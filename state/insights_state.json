@@ -10,12 +10,22 @@
       "ig_id": "18119777483026032",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Casa Pia procura triunfo importante para dar um “e",
+      "source": "rtp.pt/desporto",
+      "ts": 1796605372.6538815,
+      "fb_id": "1422454756404852",
+      "fb_media_id": "1422454756404852",
+      "ig_id": "18149220910719228",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "posts": 1
   },
   "dow_hours": {},
