@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Centralização: o dinheiro e a visão de curto prazo",
-      "source": "abola.pt",
-      "ts": 1796573609.4002204,
-      "fb_id": "2043763963270111",
-      "fb_media_id": "2043763963270111",
-      "ig_id": "18119777483026032",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Casa Pia procura triunfo importante para dar um “e",
       "source": "rtp.pt/desporto",
       "ts": 1796605372.6538815,
@@ -29,18 +19,55 @@
       "fb_media_id": "2223757531827809",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Gil Vicente e Académico de Viseu procuram manter-s",
+      "source": "rtp.pt/desporto",
+      "ts": 1796675826.5145462,
+      "fb_id": "1859461895139157",
+      "fb_media_id": "1859461895139157",
+      "ig_id": "18071603453791037",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
-  "sources": {},
-  "hours": {},
+  "sources": {
+    "abola.pt": {
+      "reach_avg": 3.3377000000000003,
+      "n": 1
+    }
+  },
+  "hours": {
+    "16": {
+      "reach_avg": 3.3377000000000003,
+      "n": 1
+    }
+  },
   "ig_quota": {
     "day": "2026-12-07",
-    "posts": 1
+    "posts": 2
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "dow_hours": {
+    "6-16": {
+      "reach_avg": 3.3377000000000003,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 3.3377000000000003,
+      "n": 1
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 3.3377000000000003,
+      "n": 1
+    }
+  },
+  "reward_samples": [
+    3.3377000000000003
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1796573649.4402945
+  "last_scored_ts": 1796675866.6831808
 }
