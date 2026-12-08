@@ -38,6 +38,16 @@
       "fb_media_id": "4121178514680406",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Sporting tem uma decisão para tomar sobre Vagianni",
+      "source": "abola.pt",
+      "ts": 1796713304.93065,
+      "fb_id": "1018526084026869",
+      "fb_media_id": "1018526084026869",
+      "ig_id": "18137722201895791",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -54,7 +64,7 @@
   },
   "ig_quota": {
     "day": "2026-12-08",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {
     "6-16": {
