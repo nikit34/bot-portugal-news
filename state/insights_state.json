@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Casa Pia procura triunfo importante para dar um “e",
-      "source": "rtp.pt/desporto",
-      "ts": 1796605372.6538815,
-      "fb_id": "1422454756404852",
-      "fb_media_id": "1422454756404852",
-      "ig_id": "18149220910719228",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 07.12.2026",
       "source": "digest",
       "ts": 1796605618.8607583,
@@ -48,11 +38,25 @@
       "ig_id": "18137722201895791",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Jorge Jesus: Primeiro a final four da Liga das Naç",
+      "source": "rtp.pt/desporto",
+      "ts": 1796758159.7616196,
+      "fb_id": "1180454524442771",
+      "fb_media_id": "1180454524442771",
+      "ig_id": "18226272103340542",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
     "abola.pt": {
       "reach_avg": 3.3377000000000003,
+      "n": 1
+    },
+    "rtp.pt/desporto": {
+      "reach_avg": 1.5174,
       "n": 1
     }
   },
@@ -60,33 +64,42 @@
     "16": {
       "reach_avg": 3.3377000000000003,
       "n": 1
+    },
+    "1": {
+      "reach_avg": 1.5174,
+      "n": 1
     }
   },
   "ig_quota": {
     "day": "2026-12-08",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {
     "6-16": {
       "reach_avg": 3.3377000000000003,
       "n": 1
+    },
+    "0-1": {
+      "reach_avg": 1.5174,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 3.3377000000000003,
-      "n": 1
+      "reach_avg": 2.7916100000000004,
+      "n": 2
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 3.3377000000000003,
-      "n": 1
+      "reach_avg": 2.7916100000000004,
+      "n": 2
     }
   },
   "reward_samples": [
-    3.3377000000000003
+    3.3377000000000003,
+    1.5174
   ],
   "recent_winners": [],
-  "last_scored_ts": 1796675866.6831808
+  "last_scored_ts": 1796758199.7664454
 }
