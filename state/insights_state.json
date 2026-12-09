@@ -57,6 +57,16 @@
       "fb_media_id": "1988784978766980",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Ricardo Soares nas opções para assumir o Vitória d",
+      "source": "abola.pt",
+      "ts": 1796793813.7488453,
+      "fb_id": "1462787862131377",
+      "fb_media_id": "1462787862131377",
+      "ig_id": "18130098829906008",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -81,7 +91,7 @@
   },
   "ig_quota": {
     "day": "2026-12-09",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {
     "6-16": {
