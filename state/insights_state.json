@@ -29,26 +29,6 @@
       "is_digest": true
     },
     {
-      "head": "Ricardo Soares nas opções para assumir o Vitória d",
-      "source": "abola.pt",
-      "ts": 1796793813.7488453,
-      "fb_id": "1462787862131377",
-      "fb_media_id": "1462787862131377",
-      "ig_id": "18130098829906008",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "150 adeptos portugueses identificados após noite d",
-      "source": "rtp.pt/desporto",
-      "ts": 1796854277.942904,
-      "fb_id": "2712338329220801",
-      "fb_media_id": "2712338329220801",
-      "ig_id": "18027241406949890",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 10.12.2026",
       "source": "digest",
       "ts": 1796890242.1670053,
@@ -56,16 +36,26 @@
       "fb_media_id": "3015796275443481",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "«Paulo Fonseca reforçou a sua liderança e tem a co",
+      "source": "abola.pt",
+      "ts": 1796946610.995038,
+      "fb_id": "1974494140198094",
+      "fb_media_id": "1974494140198094",
+      "ig_id": "18104201324533390",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
     "abola.pt": {
-      "reach_avg": 3.57042517661863,
-      "n": 2
+      "reach_avg": 3.273237623633041,
+      "n": 3
     },
     "rtp.pt/desporto": {
-      "reach_avg": 3.5359838007117435,
-      "n": 3
+      "reach_avg": 5.963413520284698,
+      "n": 4
     }
   },
   "hours": {
@@ -88,11 +78,19 @@
     "19": {
       "reach_avg": 4.8342,
       "n": 1
+    },
+    "5": {
+      "reach_avg": 2.5798,
+      "n": 1
+    },
+    "22": {
+      "reach_avg": 7.5817000000000005,
+      "n": 1
     }
   },
   "ig_quota": {
     "day": "2026-12-10",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {
     "6-16": {
@@ -114,18 +112,26 @@
     "1-19": {
       "reach_avg": 4.8342,
       "n": 1
+    },
+    "2-5": {
+      "reach_avg": 2.5798,
+      "n": 1
+    },
+    "2-22": {
+      "reach_avg": 7.5817000000000005,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 3.94224685860541,
-      "n": 5
+      "reach_avg": 5.962425120409515,
+      "n": 7
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 3.94224685860541,
-      "n": 5
+      "reach_avg": 5.962425120409515,
+      "n": 7
     }
   },
   "reward_samples": [
@@ -133,8 +139,10 @@
     1.5174,
     1.7262,
     3.9871,
-    4.8342
+    4.8342,
+    2.5798,
+    7.5817000000000005
   ],
   "recent_winners": [],
-  "last_scored_ts": 1796854317.9480383
+  "last_scored_ts": 1796946651.0025105
 }
