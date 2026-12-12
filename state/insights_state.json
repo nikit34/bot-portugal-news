@@ -64,6 +64,16 @@
       "fb_media_id": "2350630995702323",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Técnico do Marítimo conta com apoio dos adeptos pa",
+      "source": "rtp.pt/desporto",
+      "ts": 1797116322.0284703,
+      "fb_id": "1960403744766336",
+      "fb_media_id": "1960403744766336",
+      "ig_id": "18157168930543529",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -112,7 +122,7 @@
   },
   "ig_quota": {
     "day": "2026-12-12",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {
     "6-16": {
@@ -171,5 +181,5 @@
     2.6184000000000003
   ],
   "recent_winners": [],
-  "last_scored_ts": 1797034672.7009497
+  "last_scored_ts": 1797116362.0364268
 }
