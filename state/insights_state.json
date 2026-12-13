@@ -47,16 +47,6 @@
       "is_digest": true
     },
     {
-      "head": "Fábio Pereira regressa ao comando técnico do Vizel",
-      "source": "rtp.pt/desporto",
-      "ts": 1797034632.69346,
-      "fb_id": "1164346826295892",
-      "fb_media_id": "1164346826295892",
-      "ig_id": "18361968598170039",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 12.12.2026",
       "source": "digest",
       "ts": 1797069887.8418975,
@@ -83,6 +73,16 @@
       "fb_media_id": "1028265539705202",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Nacional visita Casa Pia com ambição de “somar os",
+      "source": "rtp.pt/desporto",
+      "ts": 1797201729.5720687,
+      "fb_id": "1483051454040343",
+      "fb_media_id": "1483051454040343",
+      "ig_id": "18109455413357143",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -91,8 +91,8 @@
       "n": 4
     },
     "rtp.pt/desporto": {
-      "reach_avg": 5.963413520284698,
-      "n": 4
+      "reach_avg": 6.079072458175341,
+      "n": 5
     }
   },
   "hours": {
@@ -127,11 +127,15 @@
     "23": {
       "reach_avg": 2.6184000000000003,
       "n": 1
+    },
+    "0": {
+      "reach_avg": 6.3268,
+      "n": 1
     }
   },
   "ig_quota": {
     "day": "2026-12-13",
-    "posts": 0
+    "posts": 1
   },
   "dow_hours": {
     "6-16": {
@@ -165,18 +169,22 @@
     "3-23": {
       "reach_avg": 2.6184000000000003,
       "n": 1
+    },
+    "5-0": {
+      "reach_avg": 6.3268,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 4.959217584286661,
-      "n": 8
+      "reach_avg": 5.4826320310625265,
+      "n": 9
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 4.959217584286661,
-      "n": 8
+      "reach_avg": 5.4826320310625265,
+      "n": 9
     }
   },
   "reward_samples": [
@@ -187,8 +195,9 @@
     4.8342,
     2.5798,
     7.5817000000000005,
-    2.6184000000000003
+    2.6184000000000003,
+    6.3268
   ],
   "recent_winners": [],
-  "last_scored_ts": 1797116362.0364268
+  "last_scored_ts": 1797201769.6074119
 }
