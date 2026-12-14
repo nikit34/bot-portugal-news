@@ -83,6 +83,15 @@
       "ig_id": "18109455413357143",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Resumo do dia — 14.12.2026",
+      "source": "digest",
+      "ts": 1797237229.9177454,
+      "fb_id": "4256546397970260",
+      "fb_media_id": "4256546397970260",
+      "is_video": true,
+      "is_digest": true
     }
   ],
   "sources": {
@@ -134,8 +143,8 @@
     }
   },
   "ig_quota": {
-    "day": "2026-12-13",
-    "posts": 1
+    "day": "2026-12-14",
+    "posts": 0
   },
   "dow_hours": {
     "6-16": {
