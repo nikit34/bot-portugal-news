@@ -2,15 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Resumo do dia — 07.12.2026",
-      "source": "digest",
-      "ts": 1796605618.8607583,
-      "fb_id": "2223757531827809",
-      "fb_media_id": "2223757531827809",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
       "head": "Resumo do dia — 08.12.2026",
       "source": "digest",
       "ts": 1796711129.6778767,
@@ -56,16 +47,6 @@
       "is_digest": true
     },
     {
-      "head": "Técnico do Marítimo conta com apoio dos adeptos pa",
-      "source": "rtp.pt/desporto",
-      "ts": 1797116322.0284703,
-      "fb_id": "1960403744766336",
-      "fb_media_id": "1960403744766336",
-      "ig_id": "18157168930543529",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 13.12.2026",
       "source": "digest",
       "ts": 1797148552.2145283,
@@ -75,16 +56,6 @@
       "is_digest": true
     },
     {
-      "head": "Nacional visita Casa Pia com ambição de “somar os",
-      "source": "rtp.pt/desporto",
-      "ts": 1797201729.5720687,
-      "fb_id": "1483051454040343",
-      "fb_media_id": "1483051454040343",
-      "ig_id": "18109455413357143",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 14.12.2026",
       "source": "digest",
       "ts": 1797237229.9177454,
@@ -92,6 +63,16 @@
       "fb_media_id": "4256546397970260",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Miguel Cardoso elimina Abel Ferreira e chega à fin",
+      "source": "rtp.pt/desporto",
+      "ts": 1797304770.1873863,
+      "fb_id": "1200732289193468",
+      "fb_media_id": "1200732289193468",
+      "ig_id": "18107996891041147",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -100,8 +81,8 @@
       "n": 4
     },
     "rtp.pt/desporto": {
-      "reach_avg": 6.079072458175341,
-      "n": 5
+      "reach_avg": 4.048977504505916,
+      "n": 7
     }
   },
   "hours": {
@@ -130,8 +111,8 @@
       "n": 1
     },
     "22": {
-      "reach_avg": 7.5817000000000005,
-      "n": 1
+      "reach_avg": 4.785265,
+      "n": 3
     },
     "23": {
       "reach_avg": 2.6184000000000003,
@@ -143,8 +124,8 @@
     }
   },
   "ig_quota": {
-    "day": "2026-12-14",
-    "posts": 0
+    "day": "2026-12-15",
+    "posts": 1
   },
   "dow_hours": {
     "6-16": {
@@ -182,18 +163,26 @@
     "5-0": {
       "reach_avg": 6.3268,
       "n": 1
+    },
+    "5-22": {
+      "reach_avg": 1.5852000000000002,
+      "n": 1
+    },
+    "6-22": {
+      "reach_avg": 2.4577999999999998,
+      "n": 1
     }
   },
   "formats": {
     "video": {
-      "reach_avg": 5.4826320310625265,
-      "n": 9
+      "reach_avg": 3.7567216952206373,
+      "n": 11
     }
   },
   "variants": {
     "tags:3+": {
-      "reach_avg": 5.4826320310625265,
-      "n": 9
+      "reach_avg": 3.7567216952206373,
+      "n": 11
     }
   },
   "reward_samples": [
@@ -205,8 +194,10 @@
     2.5798,
     7.5817000000000005,
     2.6184000000000003,
-    6.3268
+    6.3268,
+    1.5852000000000002,
+    2.4577999999999998
   ],
   "recent_winners": [],
-  "last_scored_ts": 1797201769.6074119
+  "last_scored_ts": 1797304810.1972394
 }
