@@ -2,15 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Resumo do dia — 08.12.2026",
-      "source": "digest",
-      "ts": 1796711129.6778767,
-      "fb_id": "4121178514680406",
-      "fb_media_id": "4121178514680406",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
       "head": "Resumo do dia — 09.12.2026",
       "source": "digest",
       "ts": 1796789083.8658564,
@@ -82,6 +73,16 @@
       "fb_media_id": "2055542818457323",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Vozinha: «Tinha o sonho de jogar no Benfica» Vozin",
+      "source": "zerozero.pt",
+      "ts": 1797389566.7839203,
+      "fb_id": "1180562804694222",
+      "fb_media_id": "1180562804694222",
+      "ig_id": "17897331522688763",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -133,7 +134,7 @@
     }
   },
   "ig_quota": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "posts": 1
   },
   "dow_hours": {
@@ -208,5 +209,5 @@
     2.4577999999999998
   ],
   "recent_winners": [],
-  "last_scored_ts": 1797304810.1972394
+  "last_scored_ts": 1797389606.824727
 }
