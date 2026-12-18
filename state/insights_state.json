@@ -10,13 +10,23 @@
       "ig_id": "18072567398529139",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "11 golos a partir do banco: Samu em destaque na hi",
+      "source": "zerozero.pt",
+      "ts": 1797633703.1727917,
+      "fb_id": "1007528342060188",
+      "fb_media_id": "1007528342060188",
+      "ig_id": "18163273711512502",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-18",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
