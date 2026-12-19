@@ -2,22 +2,12 @@
   "version": 1,
   "pending": [
     {
-      "head": "Manifesto anti-Marques Mendes “rasga” relações ent",
+      "head": "Paris SG bate Mamelodi de Miguel Cardoso e revalid",
       "source": "rtp.pt/desporto",
-      "ts": 1797601393.100052,
-      "fb_id": "1154110890846100",
-      "fb_media_id": "1154110890846100",
-      "ig_id": "18072567398529139",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "11 golos a partir do banco: Samu em destaque na hi",
-      "source": "zerozero.pt",
-      "ts": 1797633703.1727917,
-      "fb_id": "1007528342060188",
-      "fb_media_id": "1007528342060188",
-      "ig_id": "18163273711512502",
+      "ts": 1797685231.6212234,
+      "fb_id": "1805767050724987",
+      "fb_media_id": "1805767050724987",
+      "ig_id": "18123305801005644",
       "is_video": true,
       "hashtag_n": 3
     }
@@ -25,13 +15,13 @@
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-18",
-    "posts": 2
+    "day": "2026-12-19",
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1797601433.1056697
+  "last_scored_ts": 1797685271.6302052
 }
