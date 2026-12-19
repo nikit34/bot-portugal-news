@@ -10,13 +10,23 @@
       "ig_id": "18123305801005644",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Darwin em grande: hat-trick do uruguaio na goleada",
+      "source": "zerozero.pt",
+      "ts": 1797701606.1032724,
+      "fb_id": "1727476502305036",
+      "fb_media_id": "1727476502305036",
+      "ig_id": "18430011259154236",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-19",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
