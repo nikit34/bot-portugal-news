@@ -2,45 +2,26 @@
   "version": 1,
   "pending": [
     {
-      "head": "Paris SG bate Mamelodi de Miguel Cardoso e revalid",
-      "source": "rtp.pt/desporto",
-      "ts": 1797685231.6212234,
-      "fb_id": "1805767050724987",
-      "fb_media_id": "1805767050724987",
-      "ig_id": "18123305801005644",
+      "head": "Gustavo Varela em grande forma em Itália: «Não est",
+      "source": "abola.pt",
+      "ts": 1797772021.2129745,
+      "fb_id": "1211777484838938",
+      "fb_media_id": "1211777484838938",
+      "ig_id": "18045437432648277",
       "is_video": true,
       "hashtag_n": 3
-    },
-    {
-      "head": "Darwin em grande: hat-trick do uruguaio na goleada",
-      "source": "zerozero.pt",
-      "ts": 1797701606.1032724,
-      "fb_id": "1727476502305036",
-      "fb_media_id": "1727476502305036",
-      "ig_id": "18430011259154236",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "Resumo do dia — 19.12.2026",
-      "source": "digest",
-      "ts": 1797717591.0573757,
-      "fb_id": "3452937428427810",
-      "fb_media_id": "3452937428427810",
-      "is_video": true,
-      "is_digest": true
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-19",
-    "posts": 2
+    "day": "2026-12-20",
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1797685271.6302052
+  "last_scored_ts": 1797772061.4001033
 }
