@@ -10,13 +10,23 @@
       "ig_id": "18034604558692182",
       "is_video": true,
       "hashtag_n": 2
+    },
+    {
+      "head": "Richard Ríos regressa de lesão em empate de oito g",
+      "source": "zerozero.pt",
+      "ts": 1797983063.8885124,
+      "fb_id": "2360953201357175",
+      "fb_media_id": "2360953201357175",
+      "ig_id": "18145862680714724",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-22",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
