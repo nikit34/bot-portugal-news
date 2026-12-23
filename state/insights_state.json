@@ -2,36 +2,24 @@
   "version": 1,
   "pending": [
     {
-      "head": "Brenner Lucas celebra marca importante no Santa Cl",
-      "source": "abola.pt",
-      "ts": 1797951151.617925,
-      "fb_id": "1201003835969123",
-      "fb_media_id": "1201003835969123",
-      "ig_id": "18034604558692182",
+      "head": "Autogolo de Gonçalo Silva dita vitória do Leixões",
+      "source": "rtp.pt/desporto",
+      "ts": 1798036978.5414608,
+      "ig_id": "17956046679057370",
       "is_video": true,
-      "hashtag_n": 2
-    },
-    {
-      "head": "Richard Ríos regressa de lesão em empate de oito g",
-      "source": "zerozero.pt",
-      "ts": 1797983063.8885124,
-      "fb_id": "2360953201357175",
-      "fb_media_id": "2360953201357175",
-      "ig_id": "18145862680714724",
-      "is_video": true,
-      "hashtag_n": 3
+      "hashtag_n": 5
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-22",
-    "posts": 2
+    "day": "2026-12-23",
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1797951191.6264048
+  "last_scored_ts": 1798037018.5599713
 }
