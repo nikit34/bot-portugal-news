@@ -8,13 +8,23 @@
       "ig_id": "17956046679057370",
       "is_video": true,
       "hashtag_n": 5
+    },
+    {
+      "head": "Al Jazira conquista Supertaça Emirados-Qatar frent",
+      "source": "rtp.pt/desporto",
+      "ts": 1798069356.8054936,
+      "fb_id": "1510122111046411",
+      "fb_media_id": "1510122111046411",
+      "ig_id": "18662779441036263",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-23",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
