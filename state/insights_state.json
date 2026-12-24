@@ -2,20 +2,12 @@
   "version": 1,
   "pending": [
     {
-      "head": "Autogolo de Gonçalo Silva dita vitória do Leixões",
+      "head": "Torreense mantém Feirense no fundo da tabela com g",
       "source": "rtp.pt/desporto",
-      "ts": 1798036978.5414608,
-      "ig_id": "17956046679057370",
-      "is_video": true,
-      "hashtag_n": 5
-    },
-    {
-      "head": "Al Jazira conquista Supertaça Emirados-Qatar frent",
-      "source": "rtp.pt/desporto",
-      "ts": 1798069356.8054936,
-      "fb_id": "1510122111046411",
-      "fb_media_id": "1510122111046411",
-      "ig_id": "18662779441036263",
+      "ts": 1798123431.5125332,
+      "fb_id": "1563387522296617",
+      "fb_media_id": "1563387522296617",
+      "ig_id": "18134511700840873",
       "is_video": true,
       "hashtag_n": 3
     }
@@ -23,13 +15,13 @@
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-23",
-    "posts": 2
+    "day": "2026-12-24",
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1798037018.5599713
+  "last_scored_ts": 1798123471.5153124
 }
