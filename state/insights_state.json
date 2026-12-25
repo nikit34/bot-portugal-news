@@ -8,13 +8,23 @@
       "ig_id": "18191064643425397",
       "is_video": true,
       "hashtag_n": 5
+    },
+    {
+      "head": "Benfica faz \"dobradinha\" nos nacionais de piscina",
+      "source": "rtp.pt/desporto",
+      "ts": 1798240956.3409019,
+      "fb_id": "1697074751796006",
+      "fb_media_id": "1697074751796006",
+      "ig_id": "17909220093612753",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-25",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
