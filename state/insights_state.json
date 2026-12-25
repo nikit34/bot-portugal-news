@@ -2,36 +2,24 @@
   "version": 1,
   "pending": [
     {
-      "head": "Torreense mantém Feirense no fundo da tabela com g",
-      "source": "rtp.pt/desporto",
-      "ts": 1798123431.5125332,
-      "fb_id": "1563387522296617",
-      "fb_media_id": "1563387522296617",
-      "ig_id": "18134511700840873",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "FC Porto queixa-se da «contabilidade dos cartões a",
+      "head": "Casa Pia e União de Santarém empatam em jogo parti",
       "source": "zerozero.pt",
-      "ts": 1798154711.2948942,
-      "fb_id": "1650459880160537",
-      "fb_media_id": "1650459880160537",
-      "ig_id": "18158931325539552",
+      "ts": 1798209372.8477921,
+      "ig_id": "18191064643425397",
       "is_video": true,
-      "hashtag_n": 3
+      "hashtag_n": 5
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
-    "day": "2026-12-24",
-    "posts": 2
+    "day": "2026-12-25",
+    "posts": 1
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1798123471.5153124
+  "last_scored_ts": 1798209412.8536105
 }
