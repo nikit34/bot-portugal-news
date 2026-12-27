@@ -20,6 +20,16 @@
       "ig_id": "18145949497627605",
       "is_video": true,
       "hashtag_n": 2
+    },
+    {
+      "head": "Edo Bosch deixa o Sporting O espanhol Edo Bosch de",
+      "source": "rtp.pt/desporto",
+      "ts": 1798411798.583742,
+      "fb_id": "1714833293473204",
+      "fb_media_id": "1714833293473204",
+      "ig_id": "17881326852637343",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -36,7 +46,7 @@
   },
   "ig_quota": {
     "day": "2026-12-27",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {
     "5-14": {
