@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Vinícius Júnior oferece chuteiras à equipa B do Al",
-      "source": "zerozero.pt",
-      "ts": 1798293680.3870494,
-      "fb_id": "1988843032489507",
-      "fb_media_id": "1988843032489507",
-      "ig_id": "17888434176652017",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Ex-FC Porto voa em Espanha: marcou contra Mourinho",
       "source": "abola.pt",
       "ts": 1798324852.5003414,
@@ -20,18 +10,55 @@
       "ig_id": "18125290424076681",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Benfica vence folgadamente em Vila do Conde O Benf",
+      "source": "rtp.pt/desporto",
+      "ts": 1798381182.8987832,
+      "fb_id": "2636421176839543",
+      "fb_media_id": "2636421176839543",
+      "ig_id": "18145949497627605",
+      "is_video": true,
+      "hashtag_n": 2
     }
   ],
-  "sources": {},
-  "hours": {},
-  "ig_quota": {
-    "day": "2026-12-26",
-    "posts": 2
+  "sources": {
+    "zerozero.pt": {
+      "reach_avg": 5.466,
+      "n": 1
+    }
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "hours": {
+    "14": {
+      "reach_avg": 5.466,
+      "n": 1
+    }
+  },
+  "ig_quota": {
+    "day": "2026-12-27",
+    "posts": 1
+  },
+  "dow_hours": {
+    "5-14": {
+      "reach_avg": 5.466,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 5.466,
+      "n": 1
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 5.466,
+      "n": 1
+    }
+  },
+  "reward_samples": [
+    5.466
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1798293720.4137855
+  "last_scored_ts": 1798381222.9007766
 }
