@@ -29,18 +29,28 @@
       "fb_media_id": "1805500000507648",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Gyokeres nem parece o mesmo: «O Arsenal devia ir b",
+      "source": "abola.pt",
+      "ts": 1798558869.0203812,
+      "fb_id": "2004750843834010",
+      "fb_media_id": "2004750843834010",
+      "ig_id": "17931710511446578",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {},
   "hours": {},
   "ig_quota": {
     "day": "2026-12-29",
-    "posts": 1
+    "posts": 2
   },
   "dow_hours": {},
   "formats": {},
   "variants": {},
   "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1798479359.4775105
+  "last_scored_ts": 1798558909.041851
 }
