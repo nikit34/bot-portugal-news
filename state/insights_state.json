@@ -2,26 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Paulo Duarte deixa a seleção da Guiné-Conacri por",
-      "source": "zerozero.pt",
-      "ts": 1798479319.4665112,
-      "fb_id": "1897447091434861",
-      "fb_media_id": "1897447091434861",
-      "ig_id": "18138542965758479",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "Alverca quer afastar 'fantasma' do fim de ano e ev",
-      "source": "abola.pt",
-      "ts": 1798510491.2231388,
-      "fb_id": "1186270787702486",
-      "fb_media_id": "1186270787702486",
-      "ig_id": "18105362942425795",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "Resumo do dia — 29.12.2026",
       "source": "digest",
       "ts": 1798510660.588707,
@@ -58,18 +38,68 @@
       "fb_media_id": "1220809350637936",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Farioli quer recuperar \"bons hábitos\" defensivos f",
+      "source": "rtp.pt/desporto",
+      "ts": 1798642597.8550756,
+      "fb_id": "2324878761711325",
+      "fb_media_id": "2324878761711325",
+      "ig_id": "18085963541385530",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
-  "sources": {},
-  "hours": {},
+  "sources": {
+    "zerozero.pt": {
+      "reach_avg": 6.5191,
+      "n": 1
+    },
+    "abola.pt": {
+      "reach_avg": 4.1842,
+      "n": 1
+    }
+  },
+  "hours": {
+    "17": {
+      "reach_avg": 6.5191,
+      "n": 1
+    },
+    "2": {
+      "reach_avg": 4.1842,
+      "n": 1
+    }
+  },
   "ig_quota": {
     "day": "2026-12-30",
-    "posts": 1
+    "posts": 2
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "dow_hours": {
+    "0-17": {
+      "reach_avg": 6.5191,
+      "n": 1
+    },
+    "1-2": {
+      "reach_avg": 4.1842,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 5.81863,
+      "n": 2
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 5.81863,
+      "n": 2
+    }
+  },
+  "reward_samples": [
+    6.5191,
+    4.1842
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1798558909.041851
+  "last_scored_ts": 1798642637.8572462
 }
