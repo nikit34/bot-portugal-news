@@ -48,6 +48,16 @@
       "ig_id": "18085963541385530",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "«Não basta dizermos que somos as melhores se dentr",
+      "source": "abola.pt",
+      "ts": 1798676641.8463438,
+      "fb_id": "1353199210271010",
+      "fb_media_id": "1353199210271010",
+      "ig_id": "17896937244456866",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
   "sources": {
@@ -71,8 +81,8 @@
     }
   },
   "ig_quota": {
-    "day": "2026-12-30",
-    "posts": 2
+    "day": "2026-12-31",
+    "posts": 1
   },
   "dow_hours": {
     "0-17": {
