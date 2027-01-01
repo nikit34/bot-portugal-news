@@ -2,16 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "head": "Empate no Gil Vicente - Arouca Gil Vicente e Arouc",
-      "source": "rtp.pt/desporto",
-      "ts": 1798729757.3862486,
-      "fb_id": "2493341018070856",
-      "fb_media_id": "2493341018070856",
-      "ig_id": "18041403410909252",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
       "head": "O Bentley de 839 mil euros que abalou a amizade en",
       "source": "zerozero.pt",
       "ts": 1798761931.789058,
@@ -29,18 +19,55 @@
       "fb_media_id": "1733671168415751",
       "is_video": true,
       "is_digest": true
+    },
+    {
+      "head": "Petit desafia Sporting: «Não queremos jogar num ra",
+      "source": "abola.pt",
+      "ts": 1798818107.1925952,
+      "fb_id": "1554112239953925",
+      "fb_media_id": "1554112239953925",
+      "ig_id": "18106923662437837",
+      "is_video": true,
+      "hashtag_n": 3
     }
   ],
-  "sources": {},
-  "hours": {},
+  "sources": {
+    "rtp.pt/desporto": {
+      "reach_avg": 2.7815000000000003,
+      "n": 1
+    }
+  },
+  "hours": {
+    "15": {
+      "reach_avg": 2.7815000000000003,
+      "n": 1
+    }
+  },
   "ig_quota": {
     "day": "2027-01-01",
-    "posts": 1
+    "posts": 2
   },
-  "dow_hours": {},
-  "formats": {},
-  "variants": {},
-  "reward_samples": [],
+  "dow_hours": {
+    "3-15": {
+      "reach_avg": 2.7815000000000003,
+      "n": 1
+    }
+  },
+  "formats": {
+    "video": {
+      "reach_avg": 2.7815000000000003,
+      "n": 1
+    }
+  },
+  "variants": {
+    "tags:3+": {
+      "reach_avg": 2.7815000000000003,
+      "n": 1
+    }
+  },
+  "reward_samples": [
+    2.7815000000000003
+  ],
   "recent_winners": [],
-  "last_scored_ts": 1798729797.4272227
+  "last_scored_ts": 1798818147.2002535
 }
