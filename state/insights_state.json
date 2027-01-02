@@ -2,80 +2,26 @@
   "version": 1,
   "pending": [
     {
-      "head": "O Bentley de 839 mil euros que abalou a amizade en",
+      "head": "Qual é o melhor onze de sempre da Taça da Liga? A",
       "source": "zerozero.pt",
-      "ts": 1798761931.789058,
-      "fb_id": "1541189731219982",
-      "fb_media_id": "1541189731219982",
-      "ig_id": "17934692007430821",
+      "ts": 1798899798.5929608,
+      "fb_id": "1686058976593608",
+      "fb_media_id": "1686058976593608",
+      "ig_id": "18138423217767379",
       "is_video": true,
       "hashtag_n": 3
-    },
-    {
-      "head": "Resumo do dia — 01.01.2027",
-      "source": "digest",
-      "ts": 1798762423.1588492,
-      "fb_id": "1733671168415751",
-      "fb_media_id": "1733671168415751",
-      "is_video": true,
-      "is_digest": true
-    },
-    {
-      "head": "Petit desafia Sporting: «Não queremos jogar num ra",
-      "source": "abola.pt",
-      "ts": 1798818107.1925952,
-      "fb_id": "1554112239953925",
-      "fb_media_id": "1554112239953925",
-      "ig_id": "18106923662437837",
-      "is_video": true,
-      "hashtag_n": 3
-    },
-    {
-      "head": "Marco Silva: \"Acho que [resultado] não vai decidir",
-      "source": "rtp.pt/desporto",
-      "ts": 1798849956.8407056,
-      "ig_id": "17929019805663960",
-      "is_video": true,
-      "hashtag_n": 5
     }
   ],
-  "sources": {
-    "rtp.pt/desporto": {
-      "reach_avg": 2.7815000000000003,
-      "n": 1
-    }
-  },
-  "hours": {
-    "15": {
-      "reach_avg": 2.7815000000000003,
-      "n": 1
-    }
-  },
+  "sources": {},
+  "hours": {},
   "ig_quota": {
     "day": "2027-01-02",
     "posts": 1
   },
-  "dow_hours": {
-    "3-15": {
-      "reach_avg": 2.7815000000000003,
-      "n": 1
-    }
-  },
-  "formats": {
-    "video": {
-      "reach_avg": 2.7815000000000003,
-      "n": 1
-    }
-  },
-  "variants": {
-    "tags:3+": {
-      "reach_avg": 2.7815000000000003,
-      "n": 1
-    }
-  },
-  "reward_samples": [
-    2.7815000000000003
-  ],
+  "dow_hours": {},
+  "formats": {},
+  "variants": {},
+  "reward_samples": [],
   "recent_winners": [],
-  "last_scored_ts": 1798818147.2002535
+  "last_scored_ts": 1798899838.6152833
 }
