@@ -29,6 +29,14 @@
       "ig_id": "18106923662437837",
       "is_video": true,
       "hashtag_n": 3
+    },
+    {
+      "head": "Marco Silva: \"Acho que [resultado] não vai decidir",
+      "source": "rtp.pt/desporto",
+      "ts": 1798849956.8407056,
+      "ig_id": "17929019805663960",
+      "is_video": true,
+      "hashtag_n": 5
     }
   ],
   "sources": {
@@ -44,8 +52,8 @@
     }
   },
   "ig_quota": {
-    "day": "2027-01-01",
-    "posts": 2
+    "day": "2027-01-02",
+    "posts": 1
   },
   "dow_hours": {
     "3-15": {
